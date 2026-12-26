@@ -1,0 +1,15 @@
+{
+  "currency": "INR",
+  "rates": [
+    {
+      "zone": "local",
+      "base": 0,
+      "perKg": 50
+    },
+    {
+      "zone": "national",
+      "base": 50,
+      "perKg": 60
+    }
+  ]
+}
